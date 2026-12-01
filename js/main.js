@@ -20,7 +20,7 @@ function openLb(src){$('img',lb).src=src;lb.style.display='grid'}
 $$('.vw').forEach(function(b){b.onclick=function(){openLb($('img',b).src)}});
 $$('.lg img').forEach(function(i){i.style.cursor='zoom-in';i.onclick=function(){openLb(i.src)}});
 /* project: pratinjau foto, placeholder kalau file belum ada */
-$$('.pv').forEach(function(b){var im=$('img',b);
+$$('.pv,.ps').forEach(function(b){var im=$('img',b);
  function miss(){b.classList.add('no')}
  im.addEventListener('error',miss);
  if(im.complete&&im.naturalWidth===0&&im.getAttribute('src'))miss();
